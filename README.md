@@ -1,9 +1,13 @@
 # Solar Smart Street Light with Automatic ON/OFF Circuit
 
+[![YouTube Short](https://img.shields.io/badge/YouTube%20Short-Video-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/shorts/OA1UotaFEWQ)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg?style=flat)](LICENSE)
+
 ## Overview
 A triangular cardboard-housed solar street light prototype that charges rechargeable lithium-ion cells during daylight and automatically switches a 5-LED strip on at night using an LDR (photoresistor) and transistor switching stage.
 
 - **Video Demonstration:** [YouTube Short (@TinkerVolt)](https://www.youtube.com/shorts/OA1UotaFEWQ)
+- **Bill of Materials:** [BOM.md](BOM.md)
 
 ## Photos
 | Full Setup | Circuit Close-Up | Working Output |
