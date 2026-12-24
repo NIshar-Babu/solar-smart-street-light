@@ -5,6 +5,11 @@ A triangular cardboard-housed solar street light prototype that charges recharge
 
 - **Video Demonstration:** [YouTube Short (@TinkerVolt)](https://www.youtube.com/shorts/OA1UotaFEWQ)
 
+## Photos
+| Full Setup | Circuit Close-Up | Working Output |
+| --- | --- | --- |
+| <img src="solar-street-light_setup.jpg" width="220" alt="Full setup" /> | <img src="solar-street-light_circuit.jpg" width="220" alt="Circuit close-up" /> | <img src="solar-street-light_output.jpg" width="220" alt="Working output" /> |
+
 ## Components Used
 - 2x Solar panels (6V, 100mA label)
 - 2x Lithium-ion rechargeable cells
@@ -18,5 +23,3 @@ A triangular cardboard-housed solar street light prototype that charges recharge
 
 ## Working
 1. Two solar panels mounted on top of the enclosure supply charging power through the charging/protection module to the lithium-ion cells.
-2. An LDR and resistor divider bias the transistor switching stage based on ambient light.
-3. During outdoor testing, the 5-LED strip remains off in daylight and turns on automatically at night.
